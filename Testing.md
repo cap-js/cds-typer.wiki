@@ -61,9 +61,9 @@ In that case you have to adjust the wrapper accordingly.
 cds-typer mainly emits TypeScript files, accompanied by a thin JavaScript wrapper around `cds.entities(...)` to make sure all imports work during runtime as well. The way these JavaScript files are generated will rarely change. But if you contribute a feature that causes a change in the JavaScript files, you should test them as well. For them you can use the `JSASTWrapper`.
 
 ```js
-let ast
+let jsastw
 beforeAll(async () => {
     const paths = await cds2ts.compileFromFile(locations.unit.files('X/model.cds'), { ... })
-    const jsastw = new JSASTWrapper(code)
+    jsastw = new JSASTWrapper(code)
 }    
 ```
