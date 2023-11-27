@@ -64,6 +64,9 @@ cds-typer mainly emits TypeScript files, accompanied by a thin JavaScript wrappe
 let jsastw
 beforeAll(async () => {
     const paths = await cds2ts.compileFromFile(locations.unit.files('X/model.cds'), { ... })
-    jsastw = new JSASTWrapper(code)
+    jsastw = await JSASTWrapper.initialise(path.join(paths[1], 'index.js'))
 }    
 ```
+
+Note the use of athe `.initialise` factory due to the asynchronous nature of the process of reading in the JS files.
+The resulting wrapper uses the AST produced by [Acorn](https://github.com/acornjs/acorn) internally. While the wrapper already comes with a few convenience methods, you can inspect the Acorn AST freely to make sure the generated JavaScript files match your expectations.
