@@ -4,7 +4,7 @@ If you want to check out these fixes beforehand, you can use a local installatio
 
 ```sh
 git clone https://github.com/cap-js/cds-typer 
-cds cds-typer
+cd cds-typer
 git checkout <name of the branch containing the fix>
 npm link
 cd <location of your node project>
