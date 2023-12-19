@@ -7,10 +7,10 @@ git clone https://github.com/cap-js/cds-typer
 cds cds-typer
 git checkout <name of the branch containing the fix>
 npm link
-cds <location of your node project>
+cd <location of your node project>
 npm link @cap-js/cds-typer
 ```
 
 This will use the locally checked out version of cds-typer in your project.
 
-Calling `npm install` in your repository again will remove that link again and install cds-typer from npm again.
+Calling `npm install` in your repository again will remove that link and install cds-typer from npm again.
