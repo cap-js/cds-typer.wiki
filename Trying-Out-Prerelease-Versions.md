@@ -3,7 +3,7 @@ When addressing a reported issue with a pull request, the feature is usually not
 You can try out these fixes beforehand with two methods:
 
 ### Branch Installation
-In most cases, it is sufficient to just install the branch the fix is contained in via `npm`:
+In most cases, it is sufficient to just install the branch the fix is contained in via `npm` in your project:
 
 ```sh
 npm i https://github.com/cap-js/cds-typer.git\#<name of the branch containing the fix>
