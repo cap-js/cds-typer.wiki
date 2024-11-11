@@ -30,7 +30,7 @@ Also, create a Jest testfile `test/X.test.js`. You can transfer the general stru
 
 
 ### Programmatically Generating Types for Testing
-For most tests you will compile the test model _once_ and then test several assumptions about the generated files through multiple test cases. The compilation of your model can be trigger through the `compileFromFile` method from the cds-typer core module. To make sure the tests run smoothly on all operating systems as well as in the CI pipeline, you should use the following utility functions:
+For most tests you will compile the test model _once_ and then test several assumptions about the generated files through multiple test cases. The compilation of your model can be triggered through the `compileFromFile` method from the cds-typer core module. To make sure the tests run smoothly on all operating systems as well as in the CI pipeline, you should use the following utility functions:
 
 `util.locations.unit.files(m)` will resolve the passed model `m` from the unit test directory to avoid any path confusion
 `util.locations.testOutput(m)` creates a path for a temporary directory for the test suite `m` to generate files into
@@ -52,7 +52,7 @@ Calling `compileFromFile` will return a list of paths pointing to the files that
 Once you have determined the file you want to inspect, you can wrap them in an `ASTWrapper`. There are two wrappers available:
 
 #### `ASTWrapper` for TypeScript Files
-This is the wrapper you are mainly working with for testing. It uses the native TypeScript compiler under the hood to load a given `.ts` file and parse it into an abstract syntax tree (AST). The wrapper class simplifies the structure of the original TS AST, which is quite verbose. This makes certain nodes significantly more accessible by removing some layers of indirection of enriching nodes with useful information.
+This is the wrapper you are mainly working with for testing. It uses the native TypeScript compiler under the hood to load a given `.ts` file and parse it into an abstract syntax tree (AST). The wrapper class simplifies the structure of the original TS AST, which is quite verbose. This makes certain nodes significantly more accessible by removing some layers of indirection or enriching nodes with useful information.
 You can produce such a wrapped AST as follows:
 
 ```js
