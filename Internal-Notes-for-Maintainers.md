@@ -1,0 +1,4 @@
+# Building a new release
+1. Run the _Prepare new version_ [action](https://github.com/cap-js/cds-typer/actions/workflows/prepare-next-version.yml) targeting the `main` branch. Choose whether you want to create a new minor or patch version. This will create a new pull request ([example](https://github.com/cap-js/cds-typer/pull/575)) in which the package version is bumped and the `CHANGELOG.md` is adjusted accordingly.
+2. You can usually just approve and merge this PR. Unless you need to, for example, adjust the date.
+3. Once the version in `main` is bumped, you can run the _Release_ [action](https://github.com/cap-js/cds-typer/actions/workflows/release.yml), targeting the `main` branch again.
