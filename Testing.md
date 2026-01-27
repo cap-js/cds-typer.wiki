@@ -96,5 +96,19 @@ In the [test folder](https://github.com/cap-js/cds-typer/tree/main/test/unit/fil
 Provide a `model.ts` file that illustrates how the feature you are providing/ fixing is supposed to work.
 You can check an [example usage](https://github.com/cap-js/cds-typer/blob/main/test/unit/files/actions/model.ts) in the existing tests.
 
+## 🐞 Debugging Test Output
+
+Beside setting break points in the test cases and inspecting the resulting AST therein, inspecting the code emitted by cds-typer is very helpful to diagnose issues.
+Each test suite dumps its output into a dedicated subdirectory of the operating system's temp directory. To find one such directory, do the following (vscode):
+
+1. run the test suite in isolation
+<img width="329" height="41" alt="Screenshot 2026-01-27 at 11 19 06" src="https://github.com/user-attachments/assets/d6abda1a-b67a-4a31-8910-3ad25d478882" />
+
+2. in the _Test Results_ view, you should see output starting with "preparing test output directory"
+<img width="1338" height="60" alt="Screenshot 2026-01-27 at 11 20 35" src="https://github.com/user-attachments/assets/48a67fb2-5f2a-460c-a640-7657b0ca98e8" />
+
+3. you can <kbd>ctrl</kbd> + click the following path to jump directly to that directory
+4. inspect the sources therein. The location is stable, so you can re-run the test suite and it will replace the existing files, making changes to the code generation process immediately visible
+
 
 [^1]: if there is already an appropriate folder, you can just move in there.
